@@ -1,0 +1,30 @@
+# Core Framework
+fastapi==0.95.2
+uvicorn[standard]==0.22.0
+pydantic==1.10.18
+
+# Database
+supabase==2.10.0
+
+# Authentication & Security
+python-jose==3.3.0
+passlib==1.7.4
+python-multipart==0.0.6
+
+# Validation
+email-validator==2.1.0
+
+# Configuration
+python-dotenv==1.0.0
+
+# Excel Processing
+openpyxl==3.1.5
+
+# Email
+sib-api-v3-sdk==7.6.0
+
+# Security & Rate Limiting
+slowapi==0.1.9
+
+# HTTP Client for AI API
+requests==2.31.0
